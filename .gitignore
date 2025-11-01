@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+backend/node_modules/
+backend/dist/
+restauraweb/node_modules/
+restauraweb/build/
+
+# Environment variables
+.env
+backend/.env
+restauraweb/.env
+
+# OS and editor specific files
+.DS_Store
+.vscode/
+npm-debug.log

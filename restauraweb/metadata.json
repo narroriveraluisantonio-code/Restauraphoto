@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Restorer",
+  "description": "Upload a photo to remove watermarks, scratches, and imperfections, and enhance its overall quality using AI.",
+  "requestFramePermissions": []
+}
